@@ -12,7 +12,9 @@ import {
   } from '@chakra-ui/react'
 import { VideoHeader } from './VideoHeader'
   
-import Lottie from 'lottie-react'
+import dynamic from 'next/dynamic'
+
+const Lottie = dynamic(() => import('lottie-react'), { ssr: false })
 
 export const HeroPublic = ({title, title2, desc , animation}) => {
     return (
