@@ -2,6 +2,9 @@
   "name": "lacabina",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -17,7 +20,6 @@
     "framer-motion": "^6.5.1",
     "lottie-react": "^2.4.0",
     "next": "^14.2.3",
-    "node": "^22.1.0",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "react-facebook-pixel": "^1.0.4",
