@@ -66,10 +66,10 @@ const MobileMenu = () => {
           <Link href="/blogs" passHref legacyBehavior>
             <MenuItem as="a" color="gray.800" _dark={{ color: "white" }}>Blogs</MenuItem>
           </Link>
-          <Link href="https://api.whatsapp.com/send?phone=50236741675&text=Hola%20Me%20gustaria%20mas%20%20Info%20%F0%9F%98%80" passHref legacyBehavior>
+          <Link href="https://api.whatsapp.com/send?phone=50244320800&text=Hola%20Me%20gustaria%20mas%20%20Info%20%F0%9F%98%80" passHref legacyBehavior>
             <MenuItem as="a" color="gray.800" _dark={{ color: "white" }}>Contactanos</MenuItem>
           </Link>
-          <Link href="https://api.whatsapp.com/send?phone=50236741675&text=Buenas%2C%20me%20gustaria%20angendar%20una%20fecha%20!%20%F0%9F%93%86%F0%9F%98%80" passHref legacyBehavior>
+          <Link href="https://api.whatsapp.com/send?phone=50244320800&text=Buenas%2C%20me%20gustaria%20angendar%20una%20fecha%20!%20%F0%9F%93%86%F0%9F%98%80" passHref legacyBehavior>
             <MenuItem as="a" color="gray.800" _dark={{ color: "white" }}>Agendar Fecha</MenuItem>
           </Link>
         </MenuGroup>
@@ -134,7 +134,7 @@ export const Header = () => {
         </Link>
         
         <ChakraLink
-          href="https://api.whatsapp.com/send?phone=50236741675&text=Hola%20Me%20gustaria%20mas%20%20Info%20%F0%9F%98%80"
+          href="https://api.whatsapp.com/send?phone=50244320800&text=Hola%20Me%20gustaria%20mas%20%20Info%20%F0%9F%98%80"
           display={{ base: "none", lg: "inline-block" }}
           isExternal
         >
@@ -144,7 +144,7 @@ export const Header = () => {
         </ChakraLink>
         
         <ChakraLink
-          href="https://api.whatsapp.com/send?phone=50236741675&text=Buenas%2C%20me%20gustaria%20angendar%20una%20fecha%20!%20%F0%9F%93%86%F0%9F%98%80"
+          href="https://api.whatsapp.com/send?phone=50244320800&text=Buenas%2C%20me%20gustaria%20angendar%20una%20fecha%20!%20%F0%9F%93%86%F0%9F%98%80"
           display={{ base: "none", lg: "inline-block" }}
           isExternal
         >

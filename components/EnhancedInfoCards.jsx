@@ -63,7 +63,7 @@ export const EnhancedInfoCards = ({ dataCard }) => {
           rightIcon={<Icon as={ArrowForwardIcon} />}
           alignSelf="flex-start"
           as="a"
-          href="https://api.whatsapp.com/send?phone=50236741675&text=Hola%20Me%20gustaria%20mas%20%20Info%20%F0%9F%98%80"
+          href="https://api.whatsapp.com/send?phone=50244320800&text=Hola%20Me%20gustaria%20mas%20%20Info%20%F0%9F%98%80"
         >
           Saber más
         </Button>
